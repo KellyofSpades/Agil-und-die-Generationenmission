@@ -1,0 +1,28 @@
+body
+{
+    background-color: #fA9A93;
+}
+p
+{
+    font-family: "Verdana", monospace;
+    font-size: 14px;
+}
+a
+{
+    font-family: "Verdana", monospace;
+    font-size: 18px;
+}
+a:hover
+{
+    color: white;
+}
+h1 /*Main heading*/
+{
+    font-family: "Verdana";
+    font-size: 38px;
+}
+h2 /*subheading*/
+{
+    font-family: "Verdana";
+    font-size: 20px;
+}
