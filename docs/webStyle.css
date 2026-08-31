@@ -1,6 +1,6 @@
 body
 {
-    background-color: #fA9A93;
+    background-color: #3485D1;
 }
 p
 {
@@ -20,9 +20,26 @@ h1 /*Main heading*/
 {
     font-family: "Verdana";
     font-size: 38px;
+    text-decoration: underline;
+    color: #FFBC47;
 }
-h2 /*subheading*/
+h2 /*Subheading, German variation*/
 {
     font-family: "Verdana";
     font-size: 20px;
+    font-style: italic;
+    color: #FFC45E;
+}
+h3 /*Headings for titles after the Main*/
+{
+    font-family: "Verdana";
+    font-size: 28px;
+    color: #FFBC47;
+}
+h4 /*Subheadings for the titles after the main, German variation*/
+{
+    font-family: "Verdana";
+    font-size: 17px;
+    font-style: italic;
+    color: #FFC45E;
 }
