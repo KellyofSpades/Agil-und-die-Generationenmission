@@ -1,16 +1,19 @@
 body
 {
-    background-color: #3485D1;
+    background-color: #0A1828;
+    color: #f8c56c;
 }
 p
 {
     font-family: "Verdana", monospace;
-    font-size: 14px;
+    font-size: 16px;
+    color: #31c3be;
 }
 a
 {
     font-family: "Verdana", monospace;
-    font-size: 18px;
+    font-size: 20px;
+    color: #178582;
 }
 a:hover
 {
@@ -19,27 +22,27 @@ a:hover
 h1 /*Main heading*/
 {
     font-family: "Verdana";
-    font-size: 38px;
+    font-size: 40px;
     text-decoration: underline;
-    color: #FFBC47;
+    color: #f7ae5f;
 }
 h2 /*Subheading, German variation*/
 {
     font-family: "Verdana";
-    font-size: 20px;
+    font-size: 22px;
     font-style: italic;
-    color: #FFC45E;
+    color: #f8c56c;
 }
 h3 /*Headings for titles after the Main*/
 {
     font-family: "Verdana";
-    font-size: 28px;
-    color: #FFBC47;
+    font-size: 30px;
+    color: #f7ae5f;
 }
 h4 /*Subheadings for the titles after the main, German variation*/
 {
     font-family: "Verdana";
-    font-size: 17px;
+    font-size: 19px;
     font-style: italic;
-    color: #FFC45E;
+    color: #f8c56c;
 }
